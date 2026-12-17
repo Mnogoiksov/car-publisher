@@ -26,6 +26,16 @@ Captured from the original Next.js frontend in an isolated local copy, using syn
 ### Vehicle entry
 ![Vehicle entry](screenshots/04-new-vehicle.png)
 
+### Destination selection and preflight
+
+![Destination selection and preflight](screenshots/05-publication-destinations.png)
+
+### Platform description templates
+
+![Platform description templates](screenshots/06-description-templates.png)
+
+All accounts are disconnected; the preflight deliberately blocks publishing. Templates are illustrative and were not saved to production.
+
 ## Architecture
 
 ```mermaid
